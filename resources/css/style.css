@@ -1,0 +1,28 @@
+html,
+body {
+    height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+.form-custom {
+    width: 50%;
+}
+
+.password-custom {
+    width: 100%;
+}
+
+.btn-custom {
+    position: absolute;
+    top: 80%;
+    left: 41%;
+}
+
+footer {
+    position: sticky;
+    top: 100%;
+    right: 0;
+}
