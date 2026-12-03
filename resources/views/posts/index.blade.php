@@ -1,4 +1,5 @@
 <x-layout>
+    <x-navbar />
     <h1 class="text-center my-5">All Posts</h1>
     <div class="d-flex align-items-center justify-content-evenly flex-wrap my-5">
         @foreach ($posts as $post)

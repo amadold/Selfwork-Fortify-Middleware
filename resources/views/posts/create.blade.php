@@ -1,4 +1,5 @@
 <x-layout>
+    <x-navbar />
     <h1 class="text-center">Post something!</h1>
     <div class="container d-flex align-items-center justify-content-center">
         <form action="{{ route('saved') }}" method="POST" enctype="multipart/form-data">

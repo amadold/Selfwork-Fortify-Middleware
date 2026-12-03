@@ -1,4 +1,5 @@
 <x-layout>
+    <x-navbar />
     <form class="container my-10 form-custom" method="POST" action="{{ route('login') }}">
         @csrf
         <div class="mb-3">

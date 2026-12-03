@@ -1,0 +1,41 @@
+<?php
+
+namespace App\Http\Requests;
+
+use Illuminate\Contracts\Validation\ValidationRule;
+use Illuminate\Foundation\Http\FormRequest;
+
+class RegisterRequest extends FormRequest
+{
+    /**
+     * Determine if the user is authorized to make this request.
+     */
+    public function authorize(): bool
+    {
+        return true;
+    }
+
+    /**
+     * Get the validation rules that apply to the request.
+     *
+     * @return array<string, ValidationRule|array<mixed>|string>
+     */
+    public function rules(): array
+    {
+        return [
+            'email' => 'required|min:3|max:250',
+            'name' => 'required|min:3|max:250',
+            'password' => 'required|min:8|max:250',
+            'checkbox' => 'required'
+        ];
+    }
+    public function messages(): array
+    {
+        return [
+            'email.required' => 'A email is required!',
+            'name.required' => 'A name is required!',
+            'password.required' => 'A password is required!',
+            'checkbox.required' => 'You must agree before submitting.'
+        ];
+    }
+}
